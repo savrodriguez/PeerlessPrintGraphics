@@ -1,0 +1,276 @@
+/* === HEADER === */
+.site-header {
+    background-image: url('/imgs/header.png');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    justify-content: center;
+    text-align: center;
+    padding: 0 15px;
+}
+
+.nav-link {
+    font-size: 1.2rem;
+}
+
+.site-header .navbar {
+    width: 100%;
+}
+
+.navbar-brand, 
+.nav-link {
+    color: #ffffff !important;
+}
+
+.nav-link:hover {
+    color: #2877c7 !important; 
+}
+
+header {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 200 !important;
+    letter-spacing: 4px;
+}
+
+/* === FOOTER === */
+.site-footer {
+    margin-top: auto; 
+    position: sticky;
+}
+
+/* === IMAGES === */
+.service-img {
+    border-radius: 10px;
+    height: 450px;
+    width: 350px;
+    object-fit: cover;
+    margin-top: 60px;
+}
+
+.service-img-full {
+    border-radius: 10px;
+    height: 300px;
+    width: 400px;
+    object-fit: cover;
+    margin-top: 60px;
+}
+
+/* === TEXT & TYPOGRAPHY === */
+body {
+    font-family: "Montserrat", sans-serif !important;
+    margin: 0;
+    padding: 0;
+}
+
+#main-head {
+    font-size: 36px;
+    color: #174572;
+    font-weight: 700 !important;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+#subline {
+    font-size: 15px;
+    font-weight: 250 !important;
+    letter-spacing: 3px;
+    text-align: center;
+    margin: 0px 20px;
+    padding-bottom: 20px;
+}
+
+#quote {
+    display: flex;  
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    border: solid #174572;
+    background-color: #174572;
+    color: white;
+    letter-spacing: 2px;
+    padding: 10px 5px;
+    font-size: 13px;
+    font-weight: 300 !important;
+    text-align: center;
+    margin: 25px auto;
+    text-decoration: none;
+}
+
+#quote:hover {
+    text-decoration: none !important;
+    background-color: #1c1c1c;
+    border: solid #1c1c1c;
+    color: white;
+}
+
+#test {
+    font-family: "Montserrat", sans-serif !important;
+    font-size: 30px;
+    font-weight: 600 !important;
+    text-align: center;
+    letter-spacing: 3px;
+    margin-top: 150px;
+}
+
+.union {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 45px;
+}
+
+#second-text {
+    font-family: "Montserrat", sans-serif !important;
+    font-size: 24px;
+    letter-spacing: 3px;
+    font-weight: 600 !important;
+    text-align: center;
+    margin: 90px 30px 30px 30px;
+    color: #174572;
+}
+
+#star {
+    height: 70px;
+    width: 240px;
+    margin-left: 220px;
+}
+
+#five {
+    margin: 30px;
+}
+
+#name {
+    font-size: 16px;
+    font-weight: 600 !important;
+    font-family: "Montserrat", sans-serif !important;
+    margin: 10px 245px;
+    padding: 20px;
+}
+
+#summary,
+#summary-darla {
+    font-size: 14px;
+    font-weight: 300 !important;
+    font-family: "Montserrat", sans-serif !important;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    letter-spacing: 1px;
+    margin: 30px auto;
+}
+
+#summary-darla {
+    margin-right: 128px;
+    margin-bottom: 50px;
+}
+
+/* === ITEM STYLES === */
+.item, 
+.item-press {
+    font-size: 15px !important;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400 !important;
+    letter-spacing: 3px;
+    border: solid #174572;
+    border-radius: 13px;
+    background-color: #174572;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.item {
+    max-width: 60%;
+    padding: 15px 2px;
+    margin: 30px;
+    margin-left: 113px !important;
+}
+
+.item-press {
+    padding: 18px 2px;
+    margin-top: 35px !important;
+    margin-left: 100px !important;
+    width: 935px !important;
+}
+
+/* === RESPONSIVE ADJUSTMENTS === */
+@media (max-width: 992px) {
+    .site-header {
+        height: auto;
+        padding: 40px 15px;
+    }
+
+    h1 {
+        font-size: 2rem !important;
+    }
+
+    .service-img,
+    .service-img-full {
+        width: 90%;
+        height: auto;
+        margin: 30px auto;
+    }
+
+    .item,
+    .item-press {
+        width: 80% !important;
+        margin: 20px auto !important;
+        padding: 15px;
+    }
+
+    #star {
+        width: 180px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    #name, #summary, #summary-darla {
+        margin: 15px auto;
+        text-align: center;
+    }
+
+    .union {
+        flex-direction: column;
+        text-align: center;
+        margin: 20px auto;
+    }
+
+    #main-head {
+        font-size: 28px;
+    }
+
+    #second-text {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 1.6rem !important;
+        letter-spacing: 2px;
+    }
+
+    #main-head {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+    .nav-link {
+        font-size: 1rem;
+    }
+
+    #quote {
+        width: 130px;
+        height: 38px;
+        font-size: 12px;
+    }
+}
